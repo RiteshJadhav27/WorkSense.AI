@@ -1,0 +1,33 @@
+# Web Framework
+fastapi[standard]==0.135.1
+uvicorn[standard]==0.34.0
+
+# Database
+sqlalchemy==2.0.40
+alembic==1.18.4
+psycopg[binary]==3.3.3
+
+# Validation
+pydantic==2.12.5
+pydantic-settings==2.9.1
+
+# Auth
+PyJWT[crypto]==2.10.1
+cryptography==44.0.2
+
+# Password Hashing
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
+
+# Forms & HTTP
+python-multipart==0.0.20
+httpx==0.28.1
+
+# AI / Analytics
+numpy==2.4.2
+pandas==2.3.3
+scikit-learn==1.8.0
+
+# Utilities
+python-dotenv==1.0.1
+Pillow>=11.1.0
